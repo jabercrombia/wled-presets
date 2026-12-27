@@ -8,6 +8,7 @@ WLED preset backups for Christmas lights. There is no code; the repo is JSON pre
 - `christmas-animation.json`: the same static presets plus animated ones, with the shuffled "christmas + animation" playlist.
 - `christmas-sections.json`: solid-color Christmas themes, one color per section (roofline, pillar, garage, floods), in presets 2–6, plus the "christmas sections playlist" (1) that cycles them. Full white only goes on the garage. The pillar gets softened white (`255,220,180`) and the floods none.
 - `christmas-ultimate.json`: the four `christmas.json` presets (2–5) plus icy twinkle (6) and C9 fairy (7) from `christmas-animation.json`, with the shuffled "ultimate christmas" playlist as preset 1. When a preset changes in another file, update its copy here too.
+- `new-years-eve.json`: gold, white and midnight-blue presets (2–6) plus the shuffled "new years eve playlist" (1). Static presets 2–3, animated 4–6 (Twinklefox and Fairy, only IDs verified on 0.14.0). Presets 4 and 5 share the icy twinkle look with the other files, so update them together.
 - Each file is a complete WLED preset backup. Restoring one replaces every preset on the controller, so each file must be self-contained: any preset a playlist uses must be in the same file.
 - In every file, preset 1 is the playlist, and the controller's boot preset is 1, so uploading a file starts its playlist on boot. Keep the playlist at ID 1 when adding presets.
 - When a static preset shared by `christmas.json` and `christmas-animation.json` changes, update it in both.

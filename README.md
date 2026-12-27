@@ -1,13 +1,14 @@
 # WLED Light Config — Christmas
 
-WLED presets for Christmas lighting. This config is only for the Christmas season.
+WLED presets for holiday lighting: Christmas, plus a New Year's Eve playlist.
 
-There are four files. Each one is a complete preset backup, so upload **one** of them. In every file, **preset 1 is the playlist**.
+There are five files. Each one is a complete preset backup, so upload **one** of them. In every file, **preset 1 is the playlist**.
 
 - **`christmas.json`**: the original static presets and playlist.
 - **`christmas-animation.json`**: the same static presets plus extra color schemes and animated effects, in a shuffled playlist.
 - **`christmas-sections.json`**: Christmas color themes with a solid color per section (roofline, pillar, garage, floods), plus a playlist.
 - **`christmas-ultimate.json`**: the `christmas.json` presets plus icy twinkle and C9 fairy, in one shuffled playlist.
+- **`new-years-eve.json`**: gold, white and midnight-blue presets for New Year's Eve, in a shuffled playlist.
 
 ## `christmas.json`
 
@@ -65,6 +66,17 @@ The pillar and floods are at the end of the roofline wire, so they get softened 
 | 5  | gold/green         | Static   | `christmas.json`           |
 | 6  | icy twinkle        | Animated | `christmas-animation.json` |
 | 7  | C9 fairy           | Animated | `christmas-animation.json` |
+
+## `new-years-eve.json`
+
+| ID | Name                   | Type     | Notes                                                |
+|----|------------------------|----------|------------------------------------------------------|
+| 1  | new years eve playlist | Playlist | Shuffles presets 2–6; static 10 min, animated 2 min |
+| 2  | gold/white             | Static   | Gold and white, softened white on the pillar         |
+| 3  | midnight blue          | Static   | Blue and white, softened white on the pillar         |
+| 4  | icy twinkle            | Animated | Twinklefox in white, pale blue and silver-blue       |
+| 5  | gold twinkle           | Animated | Twinklefox in gold, white and champagne              |
+| 6  | midnight fairy         | Animated | Fairy effect in gold, white and blue                 |
 
 ## Playlist timing
 
